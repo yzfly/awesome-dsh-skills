@@ -44,6 +44,7 @@ gongyijie85/mattpocock-skills-dsh-zh
 hackerFish/awesome-dsh-skills
 happpsee/dsh-desktop-app
 hatsuyuki0103/oh-my-deepseek-harness
+healthvietnam/healthvietnam.com
 jeremy9682/dsh-skill-pack
 kobenfang/Big8
 kobenfang/BigFish
