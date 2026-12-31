@@ -30,6 +30,7 @@ ZihaoVistonWang/Stata-AI-Skill
 akqwpeter-prog/skill-bartender
 cheshireez/dsh-skill-hub
 creght-dev/skills
+ctsien-neuro/lab-ops
 dataelement/dsh-plugin-coaligne
 dhicoc/dsh-chinese-traditional-wisdom-skill
 dhicoc/dsh-reverse-skill
