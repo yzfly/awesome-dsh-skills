@@ -62,6 +62,7 @@ linhut/gongwen-skill
 linxichen/dsh-rigorquant
 lunw/shopline-ai-toolkit-dsh
 mjylfz/dsh-skill-mover
+motsell/compose-migration-preflight
 mudden2380078550-creator/write-chinese-long-screenplay
 po-et/dsh-sheet-diff
 redfox-data/redfox-community-dsh
