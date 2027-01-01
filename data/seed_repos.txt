@@ -70,6 +70,7 @@ songoao25/dsh-contract-drafting-agent
 songoao25/dsh-virtual-product-team
 superdesigndev/superdesign-skill
 tetckx/deep-structural-analysis-skill
+thejobsapi/skills
 vdnight89/InfiniteDSH
 warm-flame-core/new-project-init
 wmengxiang/dsh-any-skills
